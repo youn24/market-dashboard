@@ -1,0 +1,6 @@
+[
+ {"headline":"日経平均、57,074円で1.93%安","value":"57,074.04（-1.93%）","source_url":"https://indexes.nikkei.co.jp/nkave/","data_time":"2026-12-16 09:32 JST","grade":"一次資料確認済み","view":"推測：57,000円を割り込んで終わると下値を試す展開になりやすい"},
+ {"headline":"日経VI、37.50に上昇","value":"37.50","source_url":"https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225vi","data_time":"2026-12-16 09:32 JST","grade":"一次資料確認済み","view":"推測：30を超える状態が続く間は値動きの荒さが残る"},
+ {"headline":"CNN恐怖・強欲指数、22で極度の恐怖","value":"22.09（前日23.94、1週間前29.29）","source_url":"https://edition.cnn.com/markets/fear-and-greed","data_time":"2026-12-15 米国終値時点","grade":"一次資料確認済み","view":"推測：25を回復するまでは戻りが売られやすい"},
+ {"headline":"Kalshi、1月FOMCで25bp利上げの確率79%","value":"利上げ79%・据え置き20%（3月は利上げ57%・据え置き37%）","source_url":"https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION","data_time":"2026-12-16 10:23 JST","grade":"一次資料確認済み","view":"推測：確率であって結果ではない。80%台に乗ると利上げはほぼ織り込み済みとみてよい"}
+]
