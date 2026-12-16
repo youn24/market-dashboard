@@ -1,0 +1,75 @@
+# 相場ダッシュボードのデータ更新（GitHub Pages 用）
+# 15分ごとに起動し、スクリプト側の判定で更新するグループを決める:
+#   - FRED 日次（ドル円 DEXJPUS・WTI原油 DCOILWTICO・米10年債 DGS10）: 1日3回（07:00 / 12:00 / 18:00 JST 以降の最初の実行）
+#   - CoinGecko（ビットコイン）: 30分おき
+#   - 予測市場（Kalshi・Polymarket）: 30分おき
+#   - 暗号資産 恐怖・強欲指数（alternative.me）: 1日2回（07:00 / 18:00 JST）
+# Yahoo!ファイナンスと CNN の非公式エンドポイントは使わない（シビル決定 2026-12-16）。
+# 注意: GitHub の schedule は数分〜数十分遅れることがある。リポジトリが60日間更新されないと schedule は自動停止する。
+name: Update dashboard data
+
+on:
+  schedule:
+    - cron: "2,17,32,47 * * * *"   # 15分おき（UTC基準。毎時0分台の混雑を避けて2分ずらす）
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "全グループを強制更新する"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch data
+        env:
+          SOZAI_DIR: data/sozai   # リポジトリ内のシビル素材スナップショット
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force }}" = "true" ]; then
+            python3 scripts/fetch_data.py --force
+          else
+            python3 scripts/fetch_data.py
+          fi
+      - name: Commit data.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/data.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "data: update dashboard $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST')"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
