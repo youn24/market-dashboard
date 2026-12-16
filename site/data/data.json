@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T10:55:27+09:00",
+ "generated_at": "2026-12-16T10:58:53+09:00",
  "timezone": "Asia/Tokyo",
  "links": {
   "x": "https://x.com/youN71285073",
@@ -61,12 +61,12 @@
  "schema_note": "v2: Yahoo・CNN の数値は使わない",
  "groups": {
   "predictions": {
-   "fetched_at": "2026-12-16T10:55:27+09:00",
+   "fetched_at": "2026-12-16T10:58:53+09:00",
    "kalshi": {
     "source_name": "Kalshi",
     "api_url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION&status=open&limit=200",
     "status": "ok",
-    "fetched_at": "2026-12-16T10:55:27+09:00",
+    "fetched_at": "2026-12-16T10:58:53+09:00",
     "events": [
      {
       "event": "KXFEDDECISION-27JAN",
@@ -569,7 +569,7 @@
     "source_name": "Polymarket",
     "api_url": "https://gamma-api.polymarket.com/events?closed=false&tag_slug=fed&limit=100",
     "status": "ok",
-    "fetched_at": "2026-12-16T10:55:27+09:00",
+    "fetched_at": "2026-12-16T10:58:53+09:00",
     "events": [
      {
       "event": "fed-decision-in-january-20260729233815502",
@@ -796,7 +796,7 @@
    "note": "確率であって結果ではありません"
   },
   "sentiment": {
-   "fetched_at": "2026-12-16T10:55:27+09:00",
+   "fetched_at": "2026-12-16T10:58:53+09:00",
    "crypto": {
     "id": "crypto_fg",
     "name": "暗号資産 恐怖・強欲指数",
@@ -809,7 +809,7 @@
     "previous_close": 5.0,
     "previous_1_week": 5.0,
     "data_time": "2026-12-16T09:00:00+09:00",
-    "fetched_at": "2026-12-16T10:55:27+09:00",
+    "fetched_at": "2026-12-16T10:58:53+09:00",
     "series": [
      {
       "d": "11/16",
@@ -939,7 +939,7 @@
    }
   },
   "fred": {
-   "fetched_at": "2026-12-16T10:55:27+09:00",
+   "fetched_at": "2026-12-16T10:58:53+09:00",
    "ok": [
     "usdjpy",
     "wti",
@@ -966,7 +966,7 @@
      "change_pct": -0.081,
      "month_change": 2.57,
      "month_change_pct": 1.619,
-     "fetched_at": "2026-12-16T10:55:27+09:00",
+     "fetched_at": "2026-12-16T10:58:53+09:00",
      "series_pts": [
       {
        "d": "11/10",
@@ -1099,7 +1099,7 @@
      "change_pct": 0.754,
      "month_change": -6.19,
      "month_change_pct": -6.847,
-     "fetched_at": "2026-12-16T10:55:27+09:00",
+     "fetched_at": "2026-12-16T10:58:53+09:00",
      "series_pts": [
       {
        "d": "11/09",
@@ -1227,7 +1227,7 @@
      "change_pct": null,
      "month_change": -0.29,
      "month_change_pct": null,
-     "fetched_at": "2026-12-16T10:55:27+09:00",
+     "fetched_at": "2026-12-16T10:58:53+09:00",
      "series_pts": [
       {
        "d": "11/13",
@@ -1346,11 +1346,11 @@
    "source_name": "Data provided by CoinGecko",
    "source_url": "https://www.coingecko.com/en/coins/bitcoin",
    "status": "ok",
-   "price": 44572.0,
-   "change_24h_pct": -2.198,
-   "month_change_pct": -30.498,
-   "data_time": "2026-12-16T10:55:27+09:00",
-   "fetched_at": "2026-12-16T10:55:27+09:00",
+   "price": 44575.0,
+   "change_24h_pct": -2.103,
+   "month_change_pct": -30.493,
+   "data_time": "2026-12-16T10:58:17+09:00",
+   "fetched_at": "2026-12-16T10:58:53+09:00",
    "series": [
     {
      "d": "11/16",
@@ -1474,7 +1474,7 @@
     },
     {
      "d": "12/16",
-     "v": 44537.15
+     "v": 44535.67
     }
    ],
    "chart_error": null
@@ -1518,7 +1518,7 @@
   ],
   "status": "ok",
   "origin": "20261216_0932.json",
-  "loaded_at": "2026-12-16T10:55:27+09:00"
+  "loaded_at": "2026-12-16T10:58:53+09:00"
  },
  "calendar": {
   "status": "placeholder",
