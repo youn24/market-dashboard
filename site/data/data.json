@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T07:27:28+09:00",
+ "generated_at": "2026-12-27T10:48:05+09:00",
  "timezone": "Asia/Tokyo",
  "links": {
   "x": "https://x.com/youN71285073",
@@ -61,12 +61,12 @@
  "schema_note": "v2: Yahoo・CNN の数値は使わない",
  "groups": {
   "predictions": {
-   "fetched_at": "2026-12-27T07:27:28+09:00",
+   "fetched_at": "2026-12-27T10:48:05+09:00",
    "kalshi": {
     "source_name": "Kalshi",
     "api_url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION&status=open&limit=200",
     "status": "ok",
-    "fetched_at": "2026-12-27T07:27:28+09:00",
+    "fetched_at": "2026-12-27T10:48:05+09:00",
     "events": [
      {
       "event": "KXFEDDECISION-27JAN",
@@ -207,8 +207,8 @@
         "key": "hold",
         "label": "据え置き",
         "ticker": "KXFEDDECISION-27APR-H0",
-        "prob": 63.5,
-        "bid": 62.0,
+        "prob": 64.0,
+        "bid": 63.0,
         "ask": 65.0,
         "prev": 63.0
        },
@@ -262,8 +262,8 @@
         "key": "hold",
         "label": "据え置き",
         "ticker": "KXFEDDECISION-27JUN-H0",
-        "prob": 62.5,
-        "bid": 61.0,
+        "prob": 63.0,
+        "bid": 62.0,
         "ask": 64.0,
         "prev": 60.0
        },
@@ -320,7 +320,7 @@
         "prob": 81.5,
         "bid": 81.0,
         "ask": 82.0,
-        "prev": 90.0
+        "prev": 82.0
        },
        "cut_big": {
         "key": "cut_big",
@@ -445,9 +445,9 @@
         "key": "cut25",
         "label": "0.25%の利下げ",
         "ticker": "KXFEDDECISION-27OCT-C25",
-        "prob": 9.0,
+        "prob": 8.5,
         "bid": 7.0,
-        "ask": 11.0,
+        "ask": 10.0,
         "prev": 12.0
        }
       },
@@ -569,7 +569,7 @@
     "source_name": "Polymarket",
     "api_url": "https://gamma-api.polymarket.com/events?closed=false&tag_slug=fed&limit=100",
     "status": "ok",
-    "fetched_at": "2026-12-27T07:27:28+09:00",
+    "fetched_at": "2026-12-27T10:48:05+09:00",
     "events": [
      {
       "event": "fed-decision-in-january-20260729233815502",
@@ -618,9 +618,9 @@
        "hike_big": {
         "key": "hike_big",
         "label": "0.50%以上の利上げ",
-        "prob": 0.9,
-        "bid": 0.8,
-        "ask": 0.9,
+        "prob": 0.8,
+        "bid": 0.7,
+        "ask": 0.8,
         "change_1d": null,
         "method": "mid"
        }
@@ -640,7 +640,7 @@
         "prob": 1.0,
         "bid": 0.9,
         "ask": 1.2,
-        "change_1d": -0.2,
+        "change_1d": -0.1,
         "method": "mid"
        },
        "cut25": {
@@ -655,10 +655,10 @@
        "hold": {
         "key": "hold",
         "label": "据え置き",
-        "prob": 34.0,
-        "bid": 33.0,
+        "prob": 34.5,
+        "bid": 34.0,
         "ask": 35.0,
-        "change_1d": -1.0,
+        "change_1d": 2.5,
         "method": "mid"
        },
        "hike25": {
@@ -667,7 +667,7 @@
         "prob": 61.5,
         "bid": 61.0,
         "ask": 62.0,
-        "change_1d": null,
+        "change_1d": -2.5,
         "method": "mid"
        },
        "hike_big": {
@@ -777,7 +777,7 @@
         "prob": 29.5,
         "bid": 29.0,
         "ask": 30.0,
-        "change_1d": 0.5,
+        "change_1d": null,
         "method": "mid"
        },
        "hike_big": {
@@ -1351,11 +1351,11 @@
    "source_name": "Data provided by CoinGecko",
    "source_url": "https://www.coingecko.com/en/coins/bitcoin",
    "status": "ok",
-   "price": 49150.0,
-   "change_24h_pct": -1.92,
-   "month_change_pct": -19.993,
-   "data_time": "2026-12-27T07:26:07+09:00",
-   "fetched_at": "2026-12-27T07:27:28+09:00",
+   "price": 49235.0,
+   "change_24h_pct": -1.485,
+   "month_change_pct": -19.855,
+   "data_time": "2026-12-27T10:47:17+09:00",
+   "fetched_at": "2026-12-27T10:48:05+09:00",
    "series": [
     {
      "d": "11/27",
@@ -1479,7 +1479,7 @@
     },
     {
      "d": "12/27",
-     "v": 49071.31
+     "v": 49233.17
     }
    ],
    "chart_error": null
@@ -1523,7 +1523,7 @@
   ],
   "status": "ok",
   "origin": "20261216_0932.json",
-  "loaded_at": "2026-12-27T07:27:28+09:00"
+  "loaded_at": "2026-12-27T10:48:05+09:00"
  },
  "calendar": {
   "status": "placeholder",
