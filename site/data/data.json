@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T08:58:35+09:00",
+ "generated_at": "2026-12-29T15:49:43+09:00",
  "timezone": "Asia/Tokyo",
  "links": {
   "x": "https://x.com/youN71285073",
@@ -61,12 +61,12 @@
  "schema_note": "v2: Yahoo・CNN の数値は使わない",
  "groups": {
   "predictions": {
-   "fetched_at": "2026-12-29T08:58:35+09:00",
+   "fetched_at": "2026-12-29T15:49:43+09:00",
    "kalshi": {
     "source_name": "Kalshi",
     "api_url": "https://api.elections.kalshi.com/trade-api/v2/markets?series_ticker=KXFEDDECISION&status=open&limit=200",
     "status": "ok",
-    "fetched_at": "2026-12-29T08:58:35+09:00",
+    "fetched_at": "2026-12-29T15:49:43+09:00",
     "events": [
      {
       "event": "KXFEDDECISION-27JAN",
@@ -82,7 +82,7 @@
         "prob": 1.5,
         "bid": 1.0,
         "ask": 2.0,
-        "prev": 2.0
+        "prev": 1.0
        },
        "hike25": {
         "key": "hike25",
@@ -143,19 +143,19 @@
         "key": "hike25",
         "label": "0.25%の利上げ",
         "ticker": "KXFEDDECISION-27MAR-H25",
-        "prob": 61.5,
-        "bid": 61.0,
-        "ask": 62.0,
+        "prob": 62.5,
+        "bid": 62.0,
+        "ask": 63.0,
         "prev": 62.0
        },
        "hold": {
         "key": "hold",
         "label": "据え置き",
         "ticker": "KXFEDDECISION-27MAR-H0",
-        "prob": 35.5,
-        "bid": 35.0,
-        "ask": 36.0,
-        "prev": 37.0
+        "prob": 34.5,
+        "bid": 34.0,
+        "ask": 35.0,
+        "prev": 36.0
        },
        "cut_big": {
         "key": "cut_big",
@@ -207,8 +207,8 @@
         "key": "hold",
         "label": "据え置き",
         "ticker": "KXFEDDECISION-27APR-H0",
-        "prob": 60.5,
-        "bid": 60.0,
+        "prob": 60.0,
+        "bid": 59.0,
         "ask": 61.0,
         "prev": 65.0
        },
@@ -262,9 +262,9 @@
         "key": "hold",
         "label": "据え置き",
         "ticker": "KXFEDDECISION-27JUN-H0",
-        "prob": 62.0,
+        "prob": 61.5,
         "bid": 60.0,
-        "ask": 64.0,
+        "ask": 63.0,
         "prev": 60.0
        },
        "cut_big": {
@@ -280,8 +280,8 @@
         "key": "cut25",
         "label": "0.25%の利下げ",
         "ticker": "KXFEDDECISION-27JUN-C25",
-        "prob": 5.5,
-        "bid": 4.0,
+        "prob": 6.0,
+        "bid": 5.0,
         "ask": 7.0,
         "prev": 4.0
        }
@@ -335,9 +335,9 @@
         "key": "cut25",
         "label": "0.25%の利下げ",
         "ticker": "KXFEDDECISION-27JUL-C25",
-        "prob": 16.5,
-        "bid": 14.0,
-        "ask": 19.0,
+        "prob": 17.0,
+        "bid": 16.0,
+        "ask": 18.0,
         "prev": 18.0
        }
       },
@@ -364,8 +364,8 @@
         "label": "0.25%の利上げ",
         "ticker": "KXFEDDECISION-27SEP-H25",
         "prob": 5.5,
-        "bid": 2.0,
-        "ask": 9.0,
+        "bid": 3.0,
+        "ask": 8.0,
         "prev": 6.0
        },
        "hold": {
@@ -476,7 +476,7 @@
         "prob": 1.5,
         "bid": 1.0,
         "ask": 2.0,
-        "prev": 2.0
+        "prev": 1.0
        },
        "hold": {
         "key": "hold",
@@ -528,9 +528,9 @@
         "key": "hike25",
         "label": "0.25%の利上げ",
         "ticker": "KXFEDDECISION-28JAN-H25",
-        "prob": 14.0,
+        "prob": 13.5,
         "bid": 13.0,
-        "ask": 15.0,
+        "ask": 14.0,
         "prev": 12.0
        },
        "hold": {
@@ -569,7 +569,7 @@
     "source_name": "Polymarket",
     "api_url": "https://gamma-api.polymarket.com/events?closed=false&tag_slug=fed&limit=100",
     "status": "ok",
-    "fetched_at": "2026-12-29T08:58:35+09:00",
+    "fetched_at": "2026-12-29T15:49:43+09:00",
     "events": [
      {
       "event": "fed-decision-in-january-20260729233815502",
@@ -600,19 +600,19 @@
        "hold": {
         "key": "hold",
         "label": "据え置き",
-        "prob": 10.5,
-        "bid": 10.0,
-        "ask": 11.0,
+        "prob": 11.5,
+        "bid": 11.0,
+        "ask": 12.0,
         "change_1d": 2.0,
         "method": "mid"
        },
        "hike25": {
         "key": "hike25",
         "label": "0.25%の利上げ",
-        "prob": 88.5,
-        "bid": 88.0,
-        "ask": 89.0,
-        "change_1d": -1.0,
+        "prob": 86.5,
+        "bid": 86.0,
+        "ask": 87.0,
+        "change_1d": -3.0,
         "method": "mid"
        },
        "hike_big": {
@@ -621,7 +621,7 @@
         "prob": 0.7,
         "bid": 0.6,
         "ask": 0.7,
-        "change_1d": -0.1,
+        "change_1d": null,
         "method": "mid"
        }
       }
@@ -638,8 +638,8 @@
         "key": "cut_big",
         "label": "0.50%以上の利下げ",
         "prob": 0.9,
-        "bid": 0.7,
-        "ask": 1.0,
+        "bid": 0.8,
+        "ask": 0.9,
         "change_1d": null,
         "method": "mid"
        },
@@ -647,7 +647,7 @@
         "key": "cut25",
         "label": "0.25%の利下げ",
         "prob": 3.4,
-        "bid": 3.3,
+        "bid": 3.2,
         "ask": 3.5,
         "change_1d": 0.2,
         "method": "mid"
@@ -655,10 +655,10 @@
        "hold": {
         "key": "hold",
         "label": "据え置き",
-        "prob": 33.0,
-        "bid": 32.0,
+        "prob": 33.5,
+        "bid": 33.0,
         "ask": 34.0,
-        "change_1d": -0.5,
+        "change_1d": -1.0,
         "method": "mid"
        },
        "hike25": {
@@ -667,7 +667,7 @@
         "prob": 62.5,
         "bid": 62.0,
         "ask": 63.0,
-        "change_1d": null,
+        "change_1d": 1.0,
         "method": "mid"
        },
        "hike_big": {
@@ -728,10 +728,10 @@
        "hike_big": {
         "key": "hike_big",
         "label": "0.50%以上の利上げ",
-        "prob": 1.4,
-        "bid": 1.1,
+        "prob": 1.5,
+        "bid": 1.2,
         "ask": 1.8,
-        "change_1d": 0.2,
+        "change_1d": 0.3,
         "method": "mid"
        }
       }
@@ -939,7 +939,7 @@
    }
   },
   "fred": {
-   "fetched_at": "2026-12-29T08:58:35+09:00",
+   "fetched_at": "2026-12-29T15:49:43+09:00",
    "ok": [
     "usdjpy",
     "wti",
@@ -966,7 +966,7 @@
      "change_pct": -0.037,
      "month_change": 2.55,
      "month_change_pct": 1.601,
-     "fetched_at": "2026-12-29T08:58:35+09:00",
+     "fetched_at": "2026-12-29T15:49:43+09:00",
      "series_pts": [
       {
        "d": "11/23",
@@ -1104,7 +1104,7 @@
      "change_pct": 2.569,
      "month_change": 5.22,
      "month_change_pct": 6.411,
-     "fetched_at": "2026-12-29T08:58:35+09:00",
+     "fetched_at": "2026-12-29T15:49:43+09:00",
      "series_pts": [
       {
        "d": "11/23",
@@ -1232,7 +1232,7 @@
      "change_pct": null,
      "month_change": 0.12,
      "month_change_pct": null,
-     "fetched_at": "2026-12-29T08:58:35+09:00",
+     "fetched_at": "2026-12-29T15:49:43+09:00",
      "series_pts": [
       {
        "d": "11/23",
@@ -1361,11 +1361,11 @@
    "source_name": "Data provided by CoinGecko",
    "source_url": "https://www.coingecko.com/en/coins/bitcoin",
    "status": "ok",
-   "price": 48964.0,
-   "change_24h_pct": -0.557,
-   "month_change_pct": -17.901,
-   "data_time": "2026-12-29T08:57:42+09:00",
-   "fetched_at": "2026-12-29T08:58:35+09:00",
+   "price": 48954.0,
+   "change_24h_pct": 1.387,
+   "month_change_pct": -17.918,
+   "data_time": "2026-12-29T15:48:36+09:00",
+   "fetched_at": "2026-12-29T15:49:43+09:00",
    "series": [
     {
      "d": "11/29",
@@ -1489,7 +1489,7 @@
     },
     {
      "d": "12/29",
-     "v": 48967.66
+     "v": 48954.7
     }
    ],
    "chart_error": null
@@ -1533,7 +1533,7 @@
   ],
   "status": "ok",
   "origin": "20261216_0932.json",
-  "loaded_at": "2026-12-29T08:58:35+09:00"
+  "loaded_at": "2026-12-29T15:49:43+09:00"
  },
  "calendar": {
   "status": "placeholder",
